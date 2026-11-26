@@ -2,14 +2,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The excuse a gamer texts the boss to skip work on GTA 6 launch week.
-// v3 (revised): v2's "the morning they announced the release date" winked
-// at the launch and read like a confession, not an excuse a tired manager
-// would almost believe. v3 drops the wink entirely: a dentist appointment
-// today that ran long and left half his face numb, so he can't talk
-// properly on calls. A real, specific, boring detail — the excuse almost
-// works because nothing about it mentions the game.
+// v4 (final revision): v3's "can't talk properly on calls" was practical,
+// not funny. v4 keeps the same dentist angle but sharpens the punchline
+// detail: the numb face leaves him drooling on his keyboard — a concrete,
+// slightly gross image that makes the excuse funny on its own terms while
+// staying just as believable and hurried. Nothing about it mentions the game.
 const ENTRY =
-  "Dentist appointment ran long, half my face is numb so I can't talk properly on calls today.";
+  "Dentist ran long, half my face is numb and I'm drooling on my keyboard, can't do calls today.";
 
 function assertValidEntry(text: string): void {
   const words = text.trim().split(/\s+/).length;
