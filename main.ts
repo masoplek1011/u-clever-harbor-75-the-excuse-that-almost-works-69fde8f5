@@ -2,12 +2,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The excuse a gamer texts the boss to skip work on GTA 6 launch week.
-// v2 (revised): "they announced the release date" reads like a real hurried
-// text to a boss, where v1's "the release date dropped" was gamer slang.
-// The joke stays the same: he grabbed the dentist slot the morning the
-// date was announced, months before launch week, and now can't move it.
+// v3 (revised): v2's "the morning they announced the release date" winked
+// at the launch and read like a confession, not an excuse a tired manager
+// would almost believe. v3 drops the wink entirely: a dentist appointment
+// today that ran long and left half his face numb, so he can't talk
+// properly on calls. A real, specific, boring detail — the excuse almost
+// works because nothing about it mentions the game.
 const ENTRY =
-  "Dentist appointment I booked the morning they announced the release date, can't move it without losing the slot.";
+  "Dentist appointment ran long, half my face is numb so I can't talk properly on calls today.";
 
 function assertValidEntry(text: string): void {
   const words = text.trim().split(/\s+/).length;
